@@ -116,6 +116,4 @@ rell_tab(tabla)
 tabla.grid(row=0,column=0,columnspan=3)
 btta.grid(row=1,column=0)
 btte.grid(row=1,column=2)
-
-
 app.mainloop()
